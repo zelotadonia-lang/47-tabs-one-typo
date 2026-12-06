@@ -16,7 +16,7 @@ LINE = (
 
 
 def entry_text() -> str:
-    """Return the single excuse line, exactly as it will be judged."""
+    """Hand back the one excuse line, word for word as the judge will see it."""
     return LINE
 
 
